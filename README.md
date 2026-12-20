@@ -29,7 +29,8 @@ Tranche AI est un assistant IA personnel autonome disponible sur **PC Windows** 
 1. Téléchargez le dernier APK dans la section [Releases](https://github.com/Tranche-X1/tranche-ai-releases/releases/latest).
 2. Installez le fichier `.apk` sur votre téléphone Android.
 3. Ouvrez **Paramètres** dans l'application pour renseigner vos clés API (Gemini, Groq ou DeepSeek) ou télécharger un modèle hors ligne en Wi-Fi.
-4. Les mises à jour suivantes sont détectées automatiquement dans **Paramètres > Mises à jour (Android)** via le manifeste `version.json`, sans perdre vos clés ni vos réglages.
+4. Deux modèles sont proposés par défaut, Qwen et Nvidia (Commencez avec un petit modèle comme Qwen2.5-1.5B).
+5. Les mises à jour suivantes sont détectées automatiquement dans **Paramètres > Mises à jour (Android)** via le manifeste `version.json`, sans perdre vos clés ni vos réglages.
 
 ## Contenu de ce dépôt
 

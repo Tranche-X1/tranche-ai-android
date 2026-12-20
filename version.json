@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
-  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.0.7/Tranche-AI-v1.0.7.apk",
-  "sha256": "2cb9933084d6032515e6959c73d292576c04c7c23fc496299ddb1df944bbdfd3",
-  "notes": "Tranche AI v1.0.7 : Clavier Android debloque (suggestions, correction automatique et glissage), repli multi-modeles et reconnaissance vocale native."
+  "versionCode": 9,
+  "versionName": "1.0.8",
+  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.0.8/Tranche-AI-v1.0.8.apk",
+  "sha256": "17525cd5c26d6cbbc2b5a6888ffdfc901655a3cd84731c61dd5ee61514a7f07e",
+  "notes": "Tranche AI v1.0.8 : Gravite 360 degres accelerometre/gyroscope corrigee (chute quand on retourne ou incline le telephone) et clavier Android complet."
 }

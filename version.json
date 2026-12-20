@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
-  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.0.6/Tranche-AI-v1.0.6.apk",
-  "sha256": "c79facc2520f40784161076d6f396ddd2d65a5e8c20ce96f8715601e7549e984",
-  "notes": "Tranche AI v1.0.6 : Repli automatique multi-modeles Gemini et Groq, blocage autofill cles API, diagnostic HTTP et reconnaissance vocale native."
+  "versionCode": 8,
+  "versionName": "1.0.7",
+  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.0.7/Tranche-AI-v1.0.7.apk",
+  "sha256": "2cb9933084d6032515e6959c73d292576c04c7c23fc496299ddb1df944bbdfd3",
+  "notes": "Tranche AI v1.0.7 : Clavier Android debloque (suggestions, correction automatique et glissage), repli multi-modeles et reconnaissance vocale native."
 }

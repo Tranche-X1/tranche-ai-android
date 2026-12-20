@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.0.3/Tranche-AI-v1.0.3.apk",
-  "sha256": "905728008ba562df6daa8bd0fe2795ddd0ae8d3ba24fc6955052ec22c8841538",
-  "notes": "Tranche AI v1.0.3 : Options Moteur IA et Mode visibles sur APK, gestion erreurs reseau sans crash et reconnaissance vocale native."
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.0.4/Tranche-AI-v1.0.4.apk",
+  "sha256": "7ebaf9195567c554785bb97067a555dc415dc4232d25b25fc23662d90e340427",
+  "notes": "Tranche AI v1.0.4 : Prompt ChatML Qwen corrige, nettoyage UTF-8, anti-cache MAJ GitHub, options Moteur IA et reconnaissance vocale native."
 }

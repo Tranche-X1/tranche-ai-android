@@ -2,6 +2,6 @@
   "versionCode": 2,
   "versionName": "1.0.1",
   "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.0.1/Tranche-AI-v1.0.1.apk",
-  "sha256": "31e0d47318e7a786ff9ae7d1f4048aa1eb854e45000646c0edc582806b7a32d0",
-  "notes": "Tranche AI v1.0.1 : Reconnaissance vocale Android native (micro et Hey Tranche), autonomie mobile complete, nettoyage cles API, bouton Enregistrer sur l appareil et mise a jour GitHub."
+  "sha256": "06829f1bfd8f41b4e7a85ea6c0532eecc84d8173083a3e29e28cce763afcb633",
+  "notes": "Tranche AI v1.0.1 : Correction User-Agent Groq/DeepSeek, reconnaissance vocale Android native, autonomie mobile complete et mise a jour GitHub."
 }

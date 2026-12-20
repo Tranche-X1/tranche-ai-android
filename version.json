@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.0.1/Tranche-AI-v1.0.1.apk",
-  "sha256": "c0aa09e4b2eaf51a65b1088e8d92d3106800e9e60cea90a2a9f1908a1a187177",
-  "notes": "Tranche AI v1.0.1 : Desactivation CapacitorHttp et ServiceWorker sur APK pour debloquer Groq/DeepSeek/Gemini, reconnaissance vocale native et mise a jour GitHub."
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.0.2/Tranche-AI-v1.0.2.apk",
+  "sha256": "53bad7abf1fc7d528420e010e9f68cf87981543ffb2254c516bc38d4b550d771",
+  "notes": "Tranche AI v1.0.2 : Desactivation CapacitorHttp et ServiceWorker sur APK pour debloquer Groq/DeepSeek/Gemini, reconnaissance vocale native et mise a jour GitHub."
 }

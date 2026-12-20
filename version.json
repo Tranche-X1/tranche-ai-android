@@ -2,6 +2,6 @@
   "versionCode": 2,
   "versionName": "1.0.1",
   "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.0.1/Tranche-AI-v1.0.1.apk",
-  "sha256": "14c5a7fd9f6d64b995e40928274832161e4841e4a1a898c40b220d1ba6fcdd5a",
-  "notes": "Tranche AI v1.0.1 : Autonomie mobile complete, voix Gemini TTS, micro WebView corrige, bouton Enregistrer sur l appareil, notifications Android natives et mise a jour GitHub directe."
+  "sha256": "31e0d47318e7a786ff9ae7d1f4048aa1eb854e45000646c0edc582806b7a32d0",
+  "notes": "Tranche AI v1.0.1 : Reconnaissance vocale Android native (micro et Hey Tranche), autonomie mobile complete, nettoyage cles API, bouton Enregistrer sur l appareil et mise a jour GitHub."
 }

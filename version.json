@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "1.1.5",
-  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.1.5/Tranche-AI-v1.1.5.apk",
-  "sha256": "7e29e4c124b1a3da44b732cbeb6cc73b057e3d68acc910cce4dd61583cd82ef7",
-  "notes": "Tranche AI v1.1.5 : Physique de rotation realiste du ninja (inertie, Magnus, rebonds/roulement) et correctifs securite bug bounty (SHA-256 modeles, OAuth URL, TTS)."
+  "versionCode": 17,
+  "versionName": "1.1.6",
+  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.1.6/Tranche-AI-v1.1.6.apk",
+  "sha256": "8f24fa2a8c6a78a4975c43bb4a9ba77427f7153527b15037c0c56d5efb920ec5",
+  "notes": "Tranche AI v1.1.6 : Connecteur natif Microsoft Outlook autonome sur Android (OAuth Device Login durci sans serveur PC)."
 }

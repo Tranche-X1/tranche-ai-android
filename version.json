@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.1.0/Tranche-AI-v1.1.0.apk",
-  "sha256": "862112c7af8be080534b3eef14ba059f30ce5126422ba1f2e194dcf92593ee61",
-  "notes": "Tranche AI v1.1.0 : Moteur LiteRT-LM avec telechargement a la demande de NVIDIA Nemotron 3.5 Bolt E4B (4.4 Go) et APK allegé (50 Mo)."
+  "versionCode": 12,
+  "versionName": "1.1.1",
+  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.1.1/Tranche-AI-v1.1.1.apk",
+  "sha256": "83a02d66247a49b3ae943f8ab72bcdb33aa661b267daecc00ede62699cbe8968",
+  "notes": "Tranche AI v1.1.1 : Choix entre Qwen2.5-1.5B (1.6 Go, ideal 8 Go RAM) et NVIDIA Nemotron 3.5 Bolt E4B (4.4 Go) en telechargement a la demande via LiteRT-LM."
 }

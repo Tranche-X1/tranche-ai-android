@@ -1,7 +1,7 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.0.0/Tranche-AI-v1.0.0.apk",
-  "sha256": "781c680eac832946b43a956f0b354967223fd471e13ca52723344af817047ce3",
-  "notes": "Tranche AI v1.0.0 APK autonome (Icone Ninja AI, Notifications, Micro mobile, Outlook, Recherche Web, Analyse Photos/Docs, LLM embarque Qwen2.5-0.5B)."
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.0.1/Tranche-AI-v1.0.1.apk",
+  "sha256": "c29e550dea6dffdea4127b6788cada10e3ac606ea6eaacad4b53a19c88b7973a",
+  "notes": "Tranche AI v1.0.1 : Autonomie mobile complete, voix Gemini TTS, micro WebView corrige, bouton Enregistrer sur l appareil, notifications et mise a jour GitHub directe."
 }

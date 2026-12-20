@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "1.1.8",
-  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.1.8/Tranche-AI-v1.1.8.apk",
-  "sha256": "63fa92700b6e67686096f27c3a8e1914a91425a455ed97c8e86bb81980eb1a4d",
-  "notes": "Tranche AI v1.1.8 : Pont IA mobile Outlook (lecture e-mails, agenda et rappels avec garde anti-injection), correction barre du haut et ouverture native du bouton MAJ."
+  "versionCode": 20,
+  "versionName": "1.2.0",
+  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.2.0/Tranche-AI-v1.2.0.apk",
+  "sha256": "6da1f647aaf733c32551c0b7b03274f43d00f30f71232828fdb539f12b13474d",
+  "notes": "Tranche AI v1.2.0 : Ponts natifs Android pour Google (Gmail, Agenda, Drive via OAuth PKCE), Notion et client MCP HTTPS generique (anti-SSRF et anti-injection)."
 }

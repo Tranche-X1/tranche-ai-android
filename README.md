@@ -12,12 +12,12 @@ Tranche AI est un assistant IA personnel autonome disponible sur **PC Windows** 
 ### IA hybride (Cloud + Hors ligne)
 - **Mode Cloud multi-fournisseurs** : bascule automatique entre **Gemini**, **Groq** et **DeepSeek**, avec recherche web temps réel pour vérifier les informations récentes.
 - **Mode Hors ligne sur Android (LiteRT-LM)** : téléchargement à la demande directement depuis l'application, avec choix du modèle selon votre téléphone :
-  - `Qwen2.5-1.5B-Instruct` (1,6 Go, recommandé pour 8 Go de RAM)
+  - `Qwen2.5-1.5B-Instruct` (1,6 Go, recommandé pour 8 Go de RAM si tu as un téléphone du pauvre)
   - `NVIDIA Nemotron 3.5 Bolt E4B` (4,4 Go, raisonnement avancé)
 - **Gestion RAM et batterie** : mode CPU par défaut (GPU activable en option) et libération automatique de la mémoire en arrière-plan ou après inactivité.
 
 ### Pièces jointes et productivité
-- **Analyse de fichiers** : envoi d'images, de PDF et de documents texte (glisser-déposer sur PC, sélecteur sur mobile) avec visionneuse intégrée (Les deux modèles cités ci-dessus ne lisent pas les images et les pièce jointes, ils font que du textes).
+- **Analyse de fichiers** : envoi d'images, de PDF et de documents texte (glisser-déposer sur PC, sélecteur sur mobile) avec visionneuse intégrée.
 - **Plugins et MCP** : connecteur **Microsoft Outlook** (e-mails et agenda), **Notion**, recherche web temps réel et support de serveurs MCP HTTPS externes.
 
 ### Sécurité et confidentialité

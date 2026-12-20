@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "1.2.4",
-  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.2.4/Tranche-AI-v1.2.4.apk",
-  "sha256": "bd21208a3e4fb2c03c92694fa66bfdd679aff25b459bd259a62b27d22d1f9005",
-  "notes": "Tranche AI v1.2.4 : Schema OAuth Google reverse-DNS officiel et remontee exacte des erreurs Gmail/Google."
+  "versionCode": 25,
+  "versionName": "1.2.5",
+  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.2.5/Tranche-AI-v1.2.5.apk",
+  "sha256": "039787a613d13b6d337cc47328758871b1582cfab78d404c6de07bd450dac20c",
+  "notes": "Tranche AI v1.2.5 : Correction troncature prompt (24000 car.) qui coupait Gmail apres Outlook et routage intelligent Gmail vs Outlook."
 }

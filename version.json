@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.0.9",
-  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.0.9/Tranche-AI-v1.0.9.apk",
-  "sha256": "66236fea2ba6e31a7df85de8b760a9c7332f74f17fb27ede900d29a1afaf651d",
-  "notes": "Tranche AI v1.0.9 : Correctifs securite bug bounty (suppression prefixe cle dans les erreurs, verrouillage URL APK GitHub, validation langue SpeechRecognizer) et gravite 360 degres."
+  "versionCode": 11,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.1.0/Tranche-AI-v1.1.0.apk",
+  "sha256": "862112c7af8be080534b3eef14ba059f30ce5126422ba1f2e194dcf92593ee61",
+  "notes": "Tranche AI v1.1.0 : Moteur LiteRT-LM avec telechargement a la demande de NVIDIA Nemotron 3.5 Bolt E4B (4.4 Go) et APK allegé (50 Mo)."
 }

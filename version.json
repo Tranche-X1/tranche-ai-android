@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.1.4",
-  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.1.4/Tranche-AI-v1.1.4.apk",
-  "sha256": "ea26ac4d096cd6320548e4fd9f99ba20c54a57748b0935a3f8cbe3f7b394e2e7",
-  "notes": "Tranche AI v1.1.4 : Mode CPU par defaut avec option GPU dans Parametres, liberation automatique de la RAM en arriere-plan et apres 90s d inactivite."
+  "versionCode": 16,
+  "versionName": "1.1.5",
+  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.1.5/Tranche-AI-v1.1.5.apk",
+  "sha256": "7e29e4c124b1a3da44b732cbeb6cc73b057e3d68acc910cce4dd61583cd82ef7",
+  "notes": "Tranche AI v1.1.5 : Physique de rotation realiste du ninja (inertie, Magnus, rebonds/roulement) et correctifs securite bug bounty (SHA-256 modeles, OAuth URL, TTS)."
 }

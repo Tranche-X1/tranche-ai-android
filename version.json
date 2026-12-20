@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.0.8",
-  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.0.8/Tranche-AI-v1.0.8.apk",
-  "sha256": "17525cd5c26d6cbbc2b5a6888ffdfc901655a3cd84731c61dd5ee61514a7f07e",
-  "notes": "Tranche AI v1.0.8 : Gravite 360 degres accelerometre/gyroscope corrigee (chute quand on retourne ou incline le telephone) et clavier Android complet."
+  "versionCode": 10,
+  "versionName": "1.0.9",
+  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.0.9/Tranche-AI-v1.0.9.apk",
+  "sha256": "66236fea2ba6e31a7df85de8b760a9c7332f74f17fb27ede900d29a1afaf651d",
+  "notes": "Tranche AI v1.0.9 : Correctifs securite bug bounty (suppression prefixe cle dans les erreurs, verrouillage URL APK GitHub, validation langue SpeechRecognizer) et gravite 360 degres."
 }

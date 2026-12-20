@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "1.1.7",
-  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.1.7/Tranche-AI-v1.1.7.apk",
-  "sha256": "b95a21fb3fdaf86cadae3faec5cdba7ac9116dc9575f515376be862eeac79d22",
-  "notes": "Tranche AI v1.1.7 : Correction affichage email Outlook (suppression du null sur comptes Hotmail/Outlook.com)."
+  "versionCode": 19,
+  "versionName": "1.1.8",
+  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.1.8/Tranche-AI-v1.1.8.apk",
+  "sha256": "63fa92700b6e67686096f27c3a8e1914a91425a455ed97c8e86bb81980eb1a4d",
+  "notes": "Tranche AI v1.1.8 : Pont IA mobile Outlook (lecture e-mails, agenda et rappels avec garde anti-injection), correction barre du haut et ouverture native du bouton MAJ."
 }

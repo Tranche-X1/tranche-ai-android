@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "1.2.0",
-  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.2.0/Tranche-AI-v1.2.0.apk",
-  "sha256": "6da1f647aaf733c32551c0b7b03274f43d00f30f71232828fdb539f12b13474d",
-  "notes": "Tranche AI v1.2.0 : Ponts natifs Android pour Google (Gmail, Agenda, Drive via OAuth PKCE), Notion et client MCP HTTPS generique (anti-SSRF et anti-injection)."
+  "versionCode": 21,
+  "versionName": "1.2.1",
+  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.2.1/Tranche-AI-v1.2.1.apk",
+  "sha256": "00135f3031531a55a37043e86d8f0f5bedfdf484b5392df633112772f3a3b4c3",
+  "notes": "Tranche AI v1.2.1 : Client ID Google integre par defaut (connexion Gmail, Agenda et Drive en 1 clic), Notion et client MCP HTTPS generique."
 }

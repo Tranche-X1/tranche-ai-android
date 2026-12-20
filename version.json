@@ -2,6 +2,6 @@
   "versionCode": 1,
   "versionName": "1.0.0",
   "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.0.0/Tranche-AI-v1.0.0.apk",
-  "sha256": "06a89af34e5ae6bc5928c8e9cc2f186552f01afc1bac4c8df4b5bdb1e95974f9",
-  "notes": "Tranche AI v1.0.0 APK autonome (Icone Ninja AI, Outlook, Recherche Web, Analyse Photos/Docs, LLM embarque Qwen2.5-0.5B)."
+  "sha256": "781c680eac832946b43a956f0b354967223fd471e13ca52723344af817047ce3",
+  "notes": "Tranche AI v1.0.0 APK autonome (Icone Ninja AI, Notifications, Micro mobile, Outlook, Recherche Web, Analyse Photos/Docs, LLM embarque Qwen2.5-0.5B)."
 }

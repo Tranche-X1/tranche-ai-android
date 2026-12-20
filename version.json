@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "1.1.6",
-  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.1.6/Tranche-AI-v1.1.6.apk",
-  "sha256": "8f24fa2a8c6a78a4975c43bb4a9ba77427f7153527b15037c0c56d5efb920ec5",
-  "notes": "Tranche AI v1.1.6 : Connecteur natif Microsoft Outlook autonome sur Android (OAuth Device Login durci sans serveur PC)."
+  "versionCode": 18,
+  "versionName": "1.1.7",
+  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.1.7/Tranche-AI-v1.1.7.apk",
+  "sha256": "b95a21fb3fdaf86cadae3faec5cdba7ac9116dc9575f515376be862eeac79d22",
+  "notes": "Tranche AI v1.1.7 : Correction affichage email Outlook (suppression du null sur comptes Hotmail/Outlook.com)."
 }

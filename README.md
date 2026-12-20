@@ -7,7 +7,7 @@ Tranche AI est un assistant IA personnel autonome disponible sur **PC Windows** 
 ### Voix et interaction naturelle
 - **Activation vocale "Hey Tranche"** : veille continue sur PC et reconnaissance vocale Android native.
 - **Synthèse vocale naturelle** : voix Gemini TTS configurables avec lecture automatique des réponses et visualisation d'ondes vocales.
-- **Compagnon ninja interactif** : physique 360° (accéléromètre et gyroscope sur mobile), lancer avec rotation réaliste, effets sonores et animations.
+- **Compagnon ninja interactif** : physique 360° (accéléromètre et gyroscope sur mobile), lancer avec rotation réaliste (ou pas lol), effets sonores et animations.
 
 ### IA hybride (Cloud + Hors ligne)
 - **Mode Cloud multi-fournisseurs** : bascule automatique entre **Gemini**, **Groq** et **DeepSeek**, avec recherche web temps réel pour vérifier les informations récentes.
@@ -17,7 +17,7 @@ Tranche AI est un assistant IA personnel autonome disponible sur **PC Windows** 
 - **Gestion RAM et batterie** : mode CPU par défaut (GPU activable en option) et libération automatique de la mémoire en arrière-plan ou après inactivité.
 
 ### Pièces jointes et productivité
-- **Analyse de fichiers** : envoi d'images, de PDF et de documents texte (glisser-déposer sur PC, sélecteur sur mobile) avec visionneuse intégrée.
+- **Analyse de fichiers** : envoi d'images, de PDF et de documents texte (glisser-déposer sur PC, sélecteur sur mobile) avec visionneuse intégrée (Les deux modèles cités ci-dessus ne lisent pas les images et les pièce jointes, ils font que du textes).
 - **Plugins et MCP** : connecteur **Microsoft Outlook** (e-mails et agenda), **Notion**, recherche web temps réel et support de serveurs MCP HTTPS externes.
 
 ### Sécurité et confidentialité

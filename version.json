@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "1.2.3",
-  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.2.3/Tranche-AI-v1.2.3.apk",
-  "sha256": "5b4d5279b24732076a952bb20b34cad7551a4313293433d9ec5ecb37b9c3bb97",
-  "notes": "Tranche AI v1.2.3 : Persistance PKCE Google (survie au retour depuis Chrome) et diagnostic exact des erreurs API Gmail."
+  "versionCode": 24,
+  "versionName": "1.2.4",
+  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.2.4/Tranche-AI-v1.2.4.apk",
+  "sha256": "bd21208a3e4fb2c03c92694fa66bfdd679aff25b459bd259a62b27d22d1f9005",
+  "notes": "Tranche AI v1.2.4 : Schema OAuth Google reverse-DNS officiel et remontee exacte des erreurs Gmail/Google."
 }

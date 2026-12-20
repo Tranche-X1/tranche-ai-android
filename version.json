@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "1.2.2",
-  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.2.2/Tranche-AI-v1.2.2.apk",
-  "sha256": "5567190c29585edbc35d417d3f1bc40b29037b5733b4968c1abb5205ed5ac604",
-  "notes": "Tranche AI v1.2.2 : Barre de notification sombre (#07090f), marges systeme Android ajustees et connexion Google en 1 clic."
+  "versionCode": 23,
+  "versionName": "1.2.3",
+  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.2.3/Tranche-AI-v1.2.3.apk",
+  "sha256": "5b4d5279b24732076a952bb20b34cad7551a4313293433d9ec5ecb37b9c3bb97",
+  "notes": "Tranche AI v1.2.3 : Persistance PKCE Google (survie au retour depuis Chrome) et diagnostic exact des erreurs API Gmail."
 }

@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "1.2.5",
-  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.2.5/Tranche-AI-v1.2.5.apk",
-  "sha256": "039787a613d13b6d337cc47328758871b1582cfab78d404c6de07bd450dac20c",
-  "notes": "Tranche AI v1.2.5 : Correction troncature prompt (24000 car.) qui coupait Gmail apres Outlook et routage intelligent Gmail vs Outlook."
+  "versionCode": 26,
+  "versionName": "1.2.6",
+  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.2.6/Tranche-AI-v1.2.6.apk",
+  "sha256": "1221ca2193a44e905e55d7a936fd8d695950fe065ddaf82a51f7cfb194e85c3e",
+  "notes": "Tranche AI v1.2.6 : Verrouillage plein ecran mobile (100% / 100dvh), suppression des barres de defilement grises et du dezoom WebView."
 }

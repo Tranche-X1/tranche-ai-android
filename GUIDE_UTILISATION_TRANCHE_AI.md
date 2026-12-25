@@ -142,6 +142,11 @@ Permet à Tranche AI PC d'utiliser les outils locaux de Claude Code (fichiers, r
    - Tranche AI lance `claude mcp serve` de manière isolée et sécurisée.
 4. **Utiliser Claude Code comme moteur IA** :
    - Dans **Paramètres > Général > Fournisseur actif**, sélectionnez **Claude Code CLI (PC)**.
+5. **Et sur Android avec un compte Claude.ai ?**
+   - Claude Code ne peut pas s'exécuter localement sur Android.
+   - Anthropic n'autorise pas la connexion OAuth d'un compte Claude.ai dans une application tierce comme Tranche AI.
+   - Pour piloter Claude Code depuis un téléphone avec votre abonnement Claude Pro ou Max, utilisez l'onglet **Code** de l'application officielle **Claude** avec `claude remote-control` lancé sur votre PC.
+   - Dans **Tranche AI Android**, utilisez soit une **clé API Anthropic** en mode autonome, soit le relais vers votre **PC Tranche AI** connecté à Claude Code.
 
 ### 4.4 Ajouter un serveur MCP HTTPS personnalisé (PC et Android)
 1. Allez dans **Paramètres > Plugins > Ajouter un serveur MCP HTTPS**.

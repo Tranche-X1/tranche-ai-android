@@ -14,7 +14,7 @@ Tranche AI est un assistant IA personnel autonome pour **Android**. Il combine u
 ### IA hybride (Cloud + Hors ligne)
 - **Mode Cloud autonome** : bascule automatique entre **Gemini**, **Anthropic (Claude Sonnet / Haiku)**, **Groq** et **DeepSeek**, avec recherche web temps réel.
 - **Mode Hors ligne (LiteRT-LM)** : téléchargement à la demande directement depuis l'application avec vérification d'intégrité SHA-256 :
-  - `Qwen2.5-1.5B-Instruct` (1,6 Go, recommandé pour 8 Go de RAM)
+  - `Qwen2.5-1.5B-Instruct` (1,6 Go, recommandé pour 8 Go de RAM si tu as un téléphone du pauvre comme moi)
   - `NVIDIA Nemotron 3.5 Bolt E4B` (4,4 Go, appareils 12 Go+ de RAM)
 - **Gestion RAM et batterie** : mode CPU par défaut (GPU en option) et libération automatique de la mémoire en arrière-plan.
 

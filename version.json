@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "1.2.6",
-  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.2.6/Tranche-AI-v1.2.6.apk",
-  "sha256": "1221ca2193a44e905e55d7a936fd8d695950fe065ddaf82a51f7cfb194e85c3e",
-  "notes": "Tranche AI v1.2.6 : Verrouillage plein ecran mobile (100% / 100dvh), suppression des barres de defilement grises et du dezoom WebView."
+  "versionCode": 27,
+  "versionName": "1.2.7",
+  "apkUrl": "https://github.com/Tranche-X1/tranche-ai-releases/releases/download/v1.2.7/Tranche-AI-v1.2.7.apk",
+  "sha256": "50ef158ffa12ad6d7d60c072d55ebbb4ae97f75d95354656e2589483f48b02d0",
+  "notes": "Tranche AI v1.2.7 : Ajout API Anthropic (Claude Sonnet/Haiku texte, images et PDF sur PC et Android), connecteur Claude Code MCP et CLI sur PC, et guide complet d utilisation."
 }

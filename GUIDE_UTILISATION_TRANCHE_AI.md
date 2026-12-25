@@ -13,7 +13,7 @@ Ce document regroupe toutes les procédures pour démarrer Tranche AI, créer vo
 - **Accéder aux paramètres** : cliquez sur l'icône engrenage en haut à droite.
 
 ### Sur Android (APK autonome)
-- **Installation** : installez la dernière release `Tranche-AI-vX.Y.Z.apk` depuis GitHub (`Tranche-X1/tranche-ai-releases`).
+- **Installation** : installez la dernière release `Tranche-AI-vX.Y.Z.apk` depuis GitHub (`Tranche-X1/tranche-ai-android`).
 - **Mises à jour intégrées** : ouvrez **Paramètres > Mises à jour (Android)** puis cliquez sur **Vérifier les mises à jour** et **Télécharger l'APK**. Vous n'avez pas besoin de vider le cache à chaque mise à jour.
 - **Permissions** : autorisez le microphone pour la dictée et le réveil vocal, ainsi que les notifications dans **Paramètres > Notifications**.
 - **Réveil vocal** : activez **Veille vocale** puis prononcez `Hey Tranche` ou `Ok Tranche`.

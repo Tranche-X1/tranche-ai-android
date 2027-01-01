@@ -1,0 +1,25 @@
+node_modules/
+.env
+.env.*
+data/
+Rapport Bounty_Bug/
+client_secret_*.json
+*secret*.json
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+android/.gradle/
+android/build/
+android/app/build/
+android/app/release/
+android/local.properties
+android/keystore.properties
+android/app/src/main/assets/models/*.task
+android/app/src/main/assets/models/*.litertlm
+*.apk
+*.aab
+*.log
+.DS_Store
+Thumbs.db
